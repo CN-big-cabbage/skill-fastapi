@@ -1,12 +1,13 @@
 ---
 name: fastapi
 description: FastAPI - 高性能 Python Web API 框架
-version: 0.1.0
+version: 0.1.1
 metadata:
   openclaw:
     requires:
-      - fastapi
-      - uvicorn
+      bins:
+        - python
+        - uvicorn
     emoji: ⚡
     homepage: https://fastapi.tiangolo.com
 ---
@@ -163,3 +164,4 @@ MIT License
 - 官网: https://fastapi.tiangolo.com
 - 文档: https://fastapi.tiangolo.com/tutorial/
 - PyPI: https://pypi.org/project/fastapi/
+
